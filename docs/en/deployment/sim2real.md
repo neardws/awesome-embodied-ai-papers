@@ -2,7 +2,7 @@
 
 [Home](../../../README.md) | [中文](../../zh-CN/deployment/sim2real.md) | [Direction index](README.md)
 
-Total: 21 papers.
+Total: 22 papers.
 
 <table width="3090">
 <thead>
@@ -336,6 +336,21 @@ Total: 21 papers.
 <td width="110" nowrap><a href="https://arxiv.org/abs/2607.24079">paper</a></td>
 <td width="110" nowrap>-</td>
 <td width="110" nowrap><a href="https://github.com/WhymustIhaveaname/R4R">code</a></td>
+<td width="240">-</td>
+</tr>
+<tr>
+<td width="120" nowrap>arXiv 2026</td>
+<td width="320"><a href="https://arxiv.org/abs/2611.15112">Elastra: A Simulation Framework for Elastic Bodies</a></td>
+<td width="420">A MuJoCo simulation framework for elastic surfaces that sink and rebound under load, such as mattresses and trampolines, validated against real mattress load curves; includes examples of training robots on elastic surfaces (e.g., Unitree G1 stand-up).</td>
+<td width="240">elastic surfaces (mattresses, trampolines)</td>
+<td width="280">validated against real mattress load curves</td>
+<td width="280">MuJoCo; Unitree G1</td>
+<td width="280">training robots on elastic surfaces, e.g., Unitree G1 stand-up</td>
+<td width="220"><a href="https://github.com/WhymustIhaveaname/elastra">code</a></td>
+<td width="360">MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies.</td>
+<td width="110" nowrap><a href="https://arxiv.org/abs/2611.15112">paper</a></td>
+<td width="110" nowrap>-</td>
+<td width="110" nowrap><a href="https://github.com/WhymustIhaveaname/elastra">code</a></td>
 <td width="240">-</td>
 </tr>
 </tbody>

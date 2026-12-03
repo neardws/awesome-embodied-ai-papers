@@ -2,7 +2,7 @@
 
 [首页](../../../README.zh-CN.md) | [英文](../../en/deployment/sim2real.md) | [方向目录](README.md)
 
-共 21 篇。
+共 22 篇。
 
 <table width="3090">
 <thead>
@@ -336,6 +336,21 @@
 <td width="110" nowrap><a href="https://arxiv.org/abs/2607.24079">论文</a></td>
 <td width="110" nowrap>-</td>
 <td width="110" nowrap><a href="https://github.com/WhymustIhaveaname/R4R">代码</a></td>
+<td width="240">-</td>
+</tr>
+<tr>
+<td width="120" nowrap>arXiv 2026</td>
+<td width="320"><a href="https://arxiv.org/abs/2611.15112">Elastra: A Simulation Framework for Elastic Bodies</a></td>
+<td width="420">MuJoCo 弹性表面仿真框架，可模拟床垫、蹦床等受力会下陷回弹的支撑面，并用真实床垫的载荷曲线验证；附带在弹性表面上训练机器人（如 Unitree G1 起身）的示例。</td>
+<td width="240">床垫、蹦床等弹性表面</td>
+<td width="280">用真实床垫的载荷曲线验证</td>
+<td width="280">MuJoCo；Unitree G1</td>
+<td width="280">在弹性表面上训练机器人（如 Unitree G1 起身）</td>
+<td width="220"><a href="https://github.com/WhymustIhaveaname/elastra">代码</a></td>
+<td width="360">在 MuJoCo 中模拟床垫、蹦床等弹性表面，用于训练机器人策略。</td>
+<td width="110" nowrap><a href="https://arxiv.org/abs/2611.15112">论文</a></td>
+<td width="110" nowrap>-</td>
+<td width="110" nowrap><a href="https://github.com/WhymustIhaveaname/elastra">代码</a></td>
 <td width="240">-</td>
 </tr>
 </tbody>
